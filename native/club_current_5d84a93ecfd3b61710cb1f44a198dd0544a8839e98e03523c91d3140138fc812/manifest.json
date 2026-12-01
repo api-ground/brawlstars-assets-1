@@ -1,0 +1,63 @@
+{
+  "immutable": true,
+  "sourceSha256": "5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812",
+  "graphSha256": "6e151de6dd5be3c723e50d9d91abcabcad5b154617be803f7caeb4845daa7f6a",
+  "files": {
+    "atlas-1.webp": "9b970e843e3a1b3fd1fb58e414bb22c2bd489b0a9281a79b9a77b4fe98c869e9",
+    "atlas-4.webp": "5aa8742e9b3bf42747a1d2856e6699c75ef85dbcba5938d60de8a190ca8cfb2d",
+    "atlas-9.webp": "26b8be502aa62f243ec124967e4037ff39c3a2934c07c4864c6466b84a1e77a1",
+    "ui.json": "6e151de6dd5be3c723e50d9d91abcabcad5b154617be803f7caeb4845daa7f6a"
+  },
+  "externalAtlasReferences": {
+    "0": {
+      "path": "/assets/native/club/atlas-0.webp",
+      "sha256": "0404811ef14be47f3bb08797917baa16ffe27cc2390f771976c00f5baeea728f",
+      "reused": true
+    },
+    "1": {
+      "path": "/assets/native/club_current_5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812/atlas-1.webp",
+      "sha256": "9b970e843e3a1b3fd1fb58e414bb22c2bd489b0a9281a79b9a77b4fe98c869e9",
+      "reused": false
+    },
+    "2": {
+      "path": "/assets/native/club/atlas-2.webp",
+      "sha256": "76aaa2bb1cc901e4d7774a941cbeb950568c36511997244dbe2b08b6f0fe0828",
+      "reused": true
+    },
+    "3": {
+      "path": "/assets/native/club/atlas-3.webp",
+      "sha256": "ea605f2783d41f589be14db7e522b5e1b249a9b84f43012d68001fc519bfaf8e",
+      "reused": true
+    },
+    "4": {
+      "path": "/assets/native/club_current_5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812/atlas-4.webp",
+      "sha256": "5aa8742e9b3bf42747a1d2856e6699c75ef85dbcba5938d60de8a190ca8cfb2d",
+      "reused": false
+    },
+    "5": {
+      "path": "/assets/native/club/atlas-5.webp",
+      "sha256": "1b317b19bd832cffea171be675ee6cf3b25bbec73195962e0f6c719fd4895901",
+      "reused": true
+    },
+    "6": {
+      "path": "/assets/native/club/atlas-6.webp",
+      "sha256": "408c20eeee439d08cbd8e0c7c91d08ef66140188e1f959c0a4832ab6e16a7be6",
+      "reused": true
+    },
+    "7": {
+      "path": "/assets/native/club/atlas-7.webp",
+      "sha256": "4358f6e0b2288538bc69b3e33d8c445b00e84fad26f47390ff471576c6bb3d78",
+      "reused": true
+    },
+    "8": {
+      "path": "/assets/native/club/atlas-8.webp",
+      "sha256": "1eed7f66cdd55196493a9d9b64855c763aa178515eee1ac59664e14274610366",
+      "reused": true
+    },
+    "9": {
+      "path": "/assets/native/club_current_5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812/atlas-9.webp",
+      "sha256": "26b8be502aa62f243ec124967e4037ff39c3a2934c07c4864c6466b84a1e77a1",
+      "reused": false
+    }
+  }
+}

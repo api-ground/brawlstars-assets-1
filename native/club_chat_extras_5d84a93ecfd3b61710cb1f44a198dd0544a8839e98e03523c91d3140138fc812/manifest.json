@@ -1,0 +1,48 @@
+{
+  "immutable": true,
+  "apkSha256": "6979200a35cb1aafd34037553b5ea80cbb3648de8641c9f45f5bd2778be2ca88",
+  "sourceSha256": "5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812",
+  "graphSha256": "99b49f941559c437963e4814b3a117b585341aaf6e9af4dfbe22d590a8abe4d8",
+  "files": {
+    "ui.json": "99b49f941559c437963e4814b3a117b585341aaf6e9af4dfbe22d590a8abe4d8"
+  },
+  "externalAtlasReferences": {
+    "2": {
+      "path": "/assets/native/club/atlas-2.webp",
+      "sha256": "76aaa2bb1cc901e4d7774a941cbeb950568c36511997244dbe2b08b6f0fe0828",
+      "reused": true,
+      "matchedAgainst": "web/public/assets/native/club/atlas-2.webp"
+    },
+    "4": {
+      "path": "/assets/native/club_current_5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812/atlas-4.webp",
+      "sha256": "5aa8742e9b3bf42747a1d2856e6699c75ef85dbcba5938d60de8a190ca8cfb2d",
+      "reused": true,
+      "matchedAgainst": "web/public/assets/native/club_current_5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812/atlas-4.webp"
+    },
+    "5": {
+      "path": "/assets/native/club/atlas-5.webp",
+      "sha256": "1b317b19bd832cffea171be675ee6cf3b25bbec73195962e0f6c719fd4895901",
+      "reused": true,
+      "matchedAgainst": "web/public/assets/native/club/atlas-5.webp"
+    },
+    "6": {
+      "path": "/assets/native/club/atlas-6.webp",
+      "sha256": "408c20eeee439d08cbd8e0c7c91d08ef66140188e1f959c0a4832ab6e16a7be6",
+      "reused": true,
+      "matchedAgainst": "web/public/assets/native/club/atlas-6.webp"
+    },
+    "7": {
+      "path": "/assets/native/club/atlas-7.webp",
+      "sha256": "4358f6e0b2288538bc69b3e33d8c445b00e84fad26f47390ff471576c6bb3d78",
+      "reused": true,
+      "matchedAgainst": "web/public/assets/native/club/atlas-7.webp"
+    },
+    "8": {
+      "path": "/assets/native/club/atlas-8.webp",
+      "sha256": "1eed7f66cdd55196493a9d9b64855c763aa178515eee1ac59664e14274610366",
+      "reused": true,
+      "matchedAgainst": "web/public/assets/native/club/atlas-8.webp"
+    }
+  },
+  "evidenceManifest": "research/native/club-current-ui/chat-extras/manifest.json"
+}
