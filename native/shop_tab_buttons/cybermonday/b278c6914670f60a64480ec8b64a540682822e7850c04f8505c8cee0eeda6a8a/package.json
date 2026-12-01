@@ -1,0 +1,218 @@
+{
+  "status": "immutable-source-backed-native-data-package",
+  "key": "cybermonday",
+  "package": "shop_tab_buttons/cybermonday/b278c6914670f60a64480ec8b64a540682822e7850c04f8505c8cee0eeda6a8a",
+  "contentHash": "b278c6914670f60a64480ec8b64a540682822e7850c04f8505c8cee0eeda6a8a",
+  "contentHashSeed": {
+    "key": "cybermonday",
+    "root": "button_navi_shop",
+    "sourceScSha256": "81352bd3179b8755ca5e8d19764d0220729bc13eb712415ec76531833d1878a8",
+    "sourceUiSha256": "2926d5f5fedc02ff7b0d4fa599b1b4640b7d0f83ef7aa9a787a50227cdc8257b",
+    "graphSha256WithRelativeAtlasPaths": "ff14b909d1958858b1430085d039537e94f109f538006265c44e841f389ea68d",
+    "atlases": [
+      {
+        "index": 0,
+        "sha256": "afa4c35415c0e9b5e6d4e311f71108040ab1f09b26502719d638d1bb8499868f",
+        "bytes": 36302,
+        "decodedRgbaSha256": "15c495a4791a034f2854aa9440475412cc59903f594e62e06bcb5e40484c413c",
+        "unwrappedPayloadKtxSha256": "07dd06d8a1a92f5e49f87fba34e83a700284807b3d2758d1f97cce832159ad9f",
+        "straightAlphaSha256": "badb0a9eda497c5cf5e3ddc8e8af4c6266b7431d8d02f9e287159c6fce00d6bd",
+        "straightAlphaBytes": 38500,
+        "straightAlphaMetrics": {
+          "webpSha256": "badb0a9eda497c5cf5e3ddc8e8af4c6266b7431d8d02f9e287159c6fce00d6bd",
+          "webpBytes": 38500,
+          "losslessRoundTripOfConvertedPixels": true,
+          "formula": "alpha>0: min(255, floor((premultiplied*255 + alpha/2)/alpha)); alpha=0: RGB=0; alpha unchanged",
+          "rePremultiplyError": {
+            "max": 0,
+            "mean": 0.0,
+            "samples": 270099,
+            "sampleUnit": "RGB channels with nonzero alpha"
+          },
+          "transparentPixelCount": 21351,
+          "clampedRgbChannelCount": 0
+        }
+      }
+    ]
+  },
+  "ui": {
+    "path": "83cc4a0e-2ebd-45bd-9c7d-c239f562a86e_bazaar_tab_button_time_limited_1_cybermonday.ui",
+    "sha256": "2926d5f5fedc02ff7b0d4fa599b1b4640b7d0f83ef7aa9a787a50227cdc8257b",
+    "config": {
+      "id": "bazaar_tab_button_time_limited_1",
+      "priority": 2,
+      "sc_file_source": "ChronosScFile",
+      "sc_file": "shop_tab_cybermonday.sc",
+      "export_name": "button_navi_shop",
+      "copy_configs": [
+        "bazaar_tab_button_default"
+      ],
+      "bindings": {
+        "me": {
+          "path": ""
+        }
+      }
+    },
+    "sourceSc": "76f1de0b-e5c1-4640-b949-4c3530f0ee5f_shop_tab_cybermonday.sc",
+    "sourceScSha256": "81352bd3179b8755ca5e8d19764d0220729bc13eb712415ec76531833d1878a8",
+    "remoteScPath": "/data/user/0/com.supercell.brawlstars/cache/events/shop_tab_data/76f1de0b-e5c1-4640-b949-4c3530f0ee5f_shop_tab_cybermonday.sc",
+    "remoteScSha256": "81352bd3179b8755ca5e8d19764d0220729bc13eb712415ec76531833d1878a8",
+    "remoteUiPath": "/data/user/0/com.supercell.brawlstars/cache/events/shop_tab_data/83cc4a0e-2ebd-45bd-9c7d-c239f562a86e_bazaar_tab_button_time_limited_1_cybermonday.ui",
+    "remoteUiSha256": "2926d5f5fedc02ff7b0d4fa599b1b4640b7d0f83ef7aa9a787a50227cdc8257b"
+  },
+  "rootExport": "button_navi_shop",
+  "rootFrames": [
+    {
+      "label": "idle",
+      "index": 0,
+      "childIndices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "children": [
+        {
+          "id": 17,
+          "name": ""
+        },
+        {
+          "id": 1,
+          "name": ""
+        },
+        {
+          "id": 12,
+          "name": "txt"
+        },
+        {
+          "id": 32,
+          "name": "notification"
+        },
+        {
+          "id": 16,
+          "name": "hit_area"
+        },
+        {
+          "id": 35,
+          "name": ""
+        }
+      ]
+    },
+    {
+      "label": "ready",
+      "index": 1,
+      "childIndices": [
+        5,
+        1,
+        2,
+        3,
+        4
+      ],
+      "children": [
+        {
+          "id": 17,
+          "name": ""
+        },
+        {
+          "id": 1,
+          "name": ""
+        },
+        {
+          "id": 12,
+          "name": "txt"
+        },
+        {
+          "id": 32,
+          "name": "notification"
+        },
+        {
+          "id": 16,
+          "name": "hit_area"
+        },
+        {
+          "id": 35,
+          "name": ""
+        }
+      ]
+    }
+  ],
+  "reachable": {
+    "objects": 36,
+    "clips": 16,
+    "shapes": 12,
+    "texts": 5,
+    "modifiers": 3,
+    "textures": 1
+  },
+  "atlasProvenance": [
+    {
+      "index": 0,
+      "decodedPng": "shop_tab_cybermonday_000.png",
+      "unwrappedPayloadOffset": 30216,
+      "unwrappedPayloadLength": 112388,
+      "unwrappedPayloadKtxSha256": "07dd06d8a1a92f5e49f87fba34e83a700284807b3d2758d1f97cce832159ad9f",
+      "decodedRgbaSha256": "15c495a4791a034f2854aa9440475412cc59903f594e62e06bcb5e40484c413c",
+      "width": 238,
+      "height": 468,
+      "webpSha256": "afa4c35415c0e9b5e6d4e311f71108040ab1f09b26502719d638d1bb8499868f",
+      "webpBytes": 36302,
+      "losslessRgbaRoundTrip": true,
+      "straightAlpha": {
+        "webpSha256": "badb0a9eda497c5cf5e3ddc8e8af4c6266b7431d8d02f9e287159c6fce00d6bd",
+        "webpBytes": 38500,
+        "losslessRoundTripOfConvertedPixels": true,
+        "formula": "alpha>0: min(255, floor((premultiplied*255 + alpha/2)/alpha)); alpha=0: RGB=0; alpha unchanged",
+        "rePremultiplyError": {
+          "max": 0,
+          "mean": 0.0,
+          "samples": 270099,
+          "sampleUnit": "RGB channels with nonzero alpha"
+        },
+        "transparentPixelCount": 21351,
+        "clampedRgbChannelCount": 0
+      }
+    }
+  ],
+  "graph": {
+    "path": "shop_tab_buttons/cybermonday/b278c6914670f60a64480ec8b64a540682822e7850c04f8505c8cee0eeda6a8a/ui.json",
+    "sha256": "9cf75487026c69f0553924fc281457ffb5489177fac3302705dc741c9aec3645",
+    "bytes": 47422
+  },
+  "renderedSourceFrames": [
+    {
+      "label": "idle",
+      "index": 0,
+      "path": "research/native/shop-background-current/native-tab-buttons/renders/cybermonday/idle.png",
+      "sha256": "afb5edb74f15a079d8c6891504ce0f477294cbafb322af8eadda9d87218dfca1",
+      "size": [
+        185,
+        64
+      ],
+      "offset": [
+        -84.0,
+        -27.0
+      ]
+    },
+    {
+      "label": "ready",
+      "index": 1,
+      "path": "research/native/shop-background-current/native-tab-buttons/renders/cybermonday/ready.png",
+      "sha256": "dec950b03de30be105f707c29c95f662eb935e71cc940f655e9da9ced9c0d052",
+      "size": [
+        181,
+        65
+      ],
+      "offset": [
+        -75.0,
+        -27.0
+      ]
+    }
+  ],
+  "scope": {
+    "capturedCacheArtOnly": true,
+    "noRuntimeSelectionImplied": true,
+    "accountFreeNewFlagsAdded": false,
+    "note": "The source graph includes its authored notification art and empty text nodes. The four .ui configs contain no FREE/NEW account or offer flags; no such flags were added."
+  }
+}

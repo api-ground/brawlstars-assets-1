@@ -1,0 +1,102 @@
+{
+  "status": "source-preserving-tab-sprite-derivative",
+  "contentHash": "de4d5d3b68bfb0958f5769bb914b02138ea9ad08a43e8dc88e56efb293ce820c",
+  "configId": "bazaar_tab_button_time_limited_2",
+  "runtimeGraphSha256": "1d79efd6c3c6995be499edf49eadf51560ebbe8447566524b1faa854f9c0f706",
+  "source": {
+    "apkSha256": "6979200a35cb1aafd34037553b5ea80cbb3648de8641c9f45f5bd2778be2ca88",
+    "package": "blackfriday/bbbc6158c6fb9491ecc9a1c3b1ec4f976bfafbd1fa2467834ef7c435de12809d",
+    "sourceScSha256": "cbe7cb186891d5a1ee33fafe2c4fab04370361212ea48fbd35c3f9906005c2b7",
+    "originalGraphSha256": "b868f0bfabe2e22873c33fa51ee53f1eb120b4b237e6778bbce4b02cef54ff5e",
+    "root": "button_navi_shop",
+    "sourceGraphPreservedExceptSprites": true,
+    "sourceGraphSha256BeforeRasterInputTextureSubstitution": "b868f0bfabe2e22873c33fa51ee53f1eb120b4b237e6778bbce4b02cef54ff5e"
+  },
+  "atlasInputs": [
+    {
+      "textureId": "0",
+      "premultiplied": {
+        "path": "/assets/native/shop_tab_buttons/blackfriday/bbbc6158c6fb9491ecc9a1c3b1ec4f976bfafbd1fa2467834ef7c435de12809d/atlas-0.webp",
+        "sha256": "eb2296f6779bcda8e08dc301ad712a8953919d64c6f918f58178ca8f879d66ef"
+      },
+      "straightAlpha": {
+        "path": "/assets/native/shop_tab_buttons/blackfriday/bbbc6158c6fb9491ecc9a1c3b1ec4f976bfafbd1fa2467834ef7c435de12809d/atlas-0-straight.webp",
+        "sha256": "61c26e23f4d7682f8cfbf96e03b233c3441ea6ffd8804d160f8284bf6e575694"
+      },
+      "width": 244,
+      "height": 468
+    }
+  ],
+  "sampling": {
+    "scale": 2,
+    "straightAlphaInput": true,
+    "webpLossless": true,
+    "webpExact": false,
+    "transparentRgb": "webp-encoder-default; input outsidecoverage is rgba(0,0,0,0)"
+  },
+  "output": {
+    "graphPath": "/assets/native/shop_tab_button_sprites/blackfriday/de4d5d3b68bfb0958f5769bb914b02138ea9ad08a43e8dc88e56efb293ce820c/ui.json",
+    "graphSha256": "1d79efd6c3c6995be499edf49eadf51560ebbe8447566524b1faa854f9c0f706",
+    "shapeCount": 12,
+    "spriteImageCount": 12,
+    "triangleCount": 89,
+    "scalingGridCount": 1,
+    "rasterScale": 2,
+    "rasterPixels": 186584,
+    "transparentPixelNonzeroRgbSamples": 0,
+    "assetFiles": {
+      "shapes/0.webp": {
+        "bytes": 1980,
+        "sha256": "535417a98ebf7ecb69d40c6148f170c4b4e165854feda0a9ebc32ab5c4158d3d"
+      },
+      "shapes/1.webp": {
+        "bytes": 10020,
+        "sha256": "b5ab09d19ac5a6b6e21475ada7816f8586f0bd714139a8015060d3588972b600"
+      },
+      "shapes/10.webp": {
+        "bytes": 178,
+        "sha256": "4465ad989ac50c93d2ada488f90e9e1f5bf94dc27212d9d2f0970e7c91773861"
+      },
+      "shapes/11.webp": {
+        "bytes": 11960,
+        "sha256": "ae64fa836f5b96013d66b8e0e9730b8bcca16333dc058af90d644e46d2a4d1ec"
+      },
+      "shapes/2.webp": {
+        "bytes": 2692,
+        "sha256": "147c2d9792667a8995197c6bf6a3d370a1b672b4982be1c31f392283a2fdc203"
+      },
+      "shapes/3.webp": {
+        "bytes": 2198,
+        "sha256": "b8d6d243043ea03819407b7d963484772ea5172f54962a2a55df07a913e03b02"
+      },
+      "shapes/4.webp": {
+        "bytes": 726,
+        "sha256": "d03c9d07125c747fae227c68ebc8a0ba4326d9b292c850076d5bdb61d9eb8b6c"
+      },
+      "shapes/5.webp": {
+        "bytes": 1406,
+        "sha256": "1549af8e5c36ab9b6b0175679ccfb875dfb141dc3bf86ffc7189e80766adb901"
+      },
+      "shapes/6.webp": {
+        "bytes": 186,
+        "sha256": "366d2062251f56356a89ebcc729509ba160019f9c626d01a8b9f4973c81e7c36"
+      },
+      "shapes/7.webp": {
+        "bytes": 44,
+        "sha256": "ae7769a0b3914b55edbdb562b2e6abf2f6a3236d99d1fdd4c3b0cbb61ee9a996"
+      },
+      "shapes/8.webp": {
+        "bytes": 1404,
+        "sha256": "29df5aadadc43a0c6e8f7b1798b88ef42d1927b0e8db7cbd008b34115ed446c8"
+      },
+      "shapes/9.webp": {
+        "bytes": 14208,
+        "sha256": "813e9243b640582a3554b499e2bc597d676bf602a054f2f4abc48d9b0e53f6d8"
+      },
+      "ui.json": {
+        "bytes": 49805,
+        "sha256": "1d79efd6c3c6995be499edf49eadf51560ebbe8447566524b1faa854f9c0f706"
+      }
+    }
+  }
+}
