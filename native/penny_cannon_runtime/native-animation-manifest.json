@@ -1,0 +1,62 @@
+{
+  "actors": {
+    "ArtilleryDudeTurret": {
+      "bindings": {
+        "attack": {
+          "clip": "attack",
+          "end": 28,
+          "fadeSeconds": 0.05,
+          "field": "PrimarySkillRecoilAnim",
+          "file": "penny_turret_attack.glb",
+          "frameCount": 29,
+          "frameRate": 30.0,
+          "looping": false,
+          "poseOnly": false,
+          "reference": "ArtilleryTurretDefaultAttack",
+          "sourceEnd": -1,
+          "sourceStart": 0,
+          "speed": 1,
+          "start": 0
+        },
+        "idle": {
+          "clip": "idle",
+          "end": 0,
+          "fadeSeconds": 0.1,
+          "field": "IdleAnim",
+          "file": "penny_turret_idle.glb",
+          "frameCount": 1,
+          "frameRate": 0,
+          "looping": true,
+          "poseOnly": true,
+          "reference": "ArtilleryTurretDefaultIdle",
+          "sourceEnd": -1,
+          "sourceStart": 0,
+          "speed": 1,
+          "start": 0
+        },
+        "spawn": {
+          "clip": "spawn",
+          "end": 35,
+          "fadeSeconds": 0.1,
+          "field": "DeployAnim",
+          "file": "penny_turret_spawn.glb",
+          "frameCount": 39,
+          "frameRate": 30.0,
+          "looping": false,
+          "poseOnly": false,
+          "reference": "ArtilleryTurretDefaultSpawn",
+          "sourceEnd": 35,
+          "sourceStart": 0,
+          "speed": 1,
+          "start": 0
+        }
+      },
+      "model": "/assets/native/penny_cannon/model/penny-cannon.glb",
+      "modelSha256": "79eaa84c6f73819d21fa72680f7f54365f0a63f9340c168a506ef2f0380f5a37"
+    }
+  },
+  "build": {
+    "sha": "da3625411bc9a15c661ab761f5e716cc4c8f9ff2",
+    "version": "70.647.1"
+  }
+}

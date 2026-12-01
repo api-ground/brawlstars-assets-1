@@ -1,0 +1,13 @@
+{
+  "source": "assets/sc/events.sc",
+  "sourceSha256": "a05c7c85432b7b76dc95e260928ca99a8d7b37e3f3f83f856b3565a771ac8bab",
+  "version": 5,
+  "exports": 4,
+  "clips": 84,
+  "shapes": 97,
+  "elements": 135141,
+  "matrices": 109099,
+  "colors": 870,
+  "unresolved": [],
+  "runtimeParityVerified": false
+}

@@ -1,0 +1,588 @@
+{
+  "assetId": "penny_normal_combat_effects",
+  "build": {
+    "sha": "da3625411bc9a15c661ab761f5e716cc4c8f9ff2",
+    "version": "70.647.1"
+  },
+  "files": [
+    {
+      "bytes": 17852,
+      "path": "atlases/effects-000.png",
+      "sha256": "f747edc30696fd163a03e902dc08b3dbb5b34c51f777ea2c1f72e1c0c0f94b61",
+      "url": "/assets/native/penny_cannon_fx/atlases/effects-000.png"
+    },
+    {
+      "bytes": 100303,
+      "path": "atlases/effects_brawler-000.png",
+      "sha256": "7a48e9aab78e40ef943dd39d08d61d3ce748317f6572ac93dd7d03eff8108ab4",
+      "url": "/assets/native/penny_cannon_fx/atlases/effects_brawler-000.png"
+    },
+    {
+      "bytes": 1004,
+      "path": "graphs/effects.json",
+      "sha256": "a010c993b5e3d271c90f11d11430d4c533877c9cd5dde9b5297386194084509e",
+      "url": "/assets/native/penny_cannon_fx/graphs/effects.json"
+    },
+    {
+      "bytes": 182248,
+      "path": "graphs/effects_brawler.json",
+      "sha256": "cc4fef6169abfee2815a943337b881335715810dfda1cae79b9c72e620d35a22",
+      "url": "/assets/native/penny_cannon_fx/graphs/effects_brawler.json"
+    }
+  ],
+  "graphs": {
+    "sc/effects.sc": {
+      "atlases": [
+        {
+          "bytes": 17852,
+          "path": "atlases/effects-000.png",
+          "sha256": "f747edc30696fd163a03e902dc08b3dbb5b34c51f777ea2c1f72e1c0c0f94b61",
+          "url": "/assets/native/penny_cannon_fx/atlases/effects-000.png"
+        }
+      ],
+      "exports": {
+        "shadow_normal_circle": 1501
+      },
+      "path": "graphs/effects.json",
+      "sha256": "a010c993b5e3d271c90f11d11430d4c533877c9cd5dde9b5297386194084509e",
+      "sourceSha256": "abb9323dba4a63c3431a9be5e3d954f12ea244c488a7664bbfb960a1fd11cfe1",
+      "url": "/assets/native/penny_cannon_fx/graphs/effects.json"
+    },
+    "sc/effects_brawler.sc": {
+      "atlases": [
+        {
+          "bytes": 100303,
+          "path": "atlases/effects_brawler-000.png",
+          "sha256": "7a48e9aab78e40ef943dd39d08d61d3ce748317f6572ac93dd7d03eff8108ab4",
+          "url": "/assets/native/penny_cannon_fx/atlases/effects_brawler-000.png"
+        }
+      ],
+      "exports": {
+        "fireball_explosion_ulti_blue": 61747,
+        "fireball_explosion_ulti_red": 61739,
+        "fireball_ground": 61721,
+        "fireball_ground_red": 61720,
+        "penny_wood_frag_1": 61315,
+        "penny_wood_frag_2": 61314,
+        "penny_wood_frag_3": 61313
+      },
+      "path": "graphs/effects_brawler.json",
+      "sha256": "cc4fef6169abfee2815a943337b881335715810dfda1cae79b9c72e620d35a22",
+      "sourceSha256": "98b2b4420df77ae7ce234795f979f364c9def72772fc7793c0e418b579e4c133",
+      "url": "/assets/native/penny_cannon_fx/graphs/effects_brawler.json"
+    }
+  },
+  "limits": [
+    "Static display graph assets only; no application boot registration or runtime consumer is installed.",
+    "No gameplay activation timing or Android runtime visual/audio/shader parity is claimed."
+  ],
+  "reuseCount": 54,
+  "reusedExistingRoots": {
+    "sc/effects.sc:bolt_1": {
+      "atlases": [],
+      "clipId": 1151,
+      "export": "bolt_1",
+      "graph": "web/public/assets/effects/graphs/5b6527330cb9f3f3.json",
+      "graphSha256": "00dc97ecdc99f8d270a2dd819f80ca96690cdf794b55402b3c5b7b8e69e1e0fe",
+      "sourceSC": "sc/effects.sc"
+    },
+    "sc/effects.sc:bolt_2": {
+      "atlases": [],
+      "clipId": 1149,
+      "export": "bolt_2",
+      "graph": "web/public/assets/effects/graphs/5b6527330cb9f3f3.json",
+      "graphSha256": "00dc97ecdc99f8d270a2dd819f80ca96690cdf794b55402b3c5b7b8e69e1e0fe",
+      "sourceSC": "sc/effects.sc"
+    },
+    "sc/effects.sc:bolt_3": {
+      "atlases": [],
+      "clipId": 1147,
+      "export": "bolt_3",
+      "graph": "web/public/assets/effects/graphs/5b6527330cb9f3f3.json",
+      "graphSha256": "00dc97ecdc99f8d270a2dd819f80ca96690cdf794b55402b3c5b7b8e69e1e0fe",
+      "sourceSC": "sc/effects.sc"
+    },
+    "sc/effects.sc:hit_star": {
+      "atlases": [],
+      "clipId": 1242,
+      "export": "hit_star",
+      "graph": "web/public/assets/effects/graphs/5b6527330cb9f3f3.json",
+      "graphSha256": "00dc97ecdc99f8d270a2dd819f80ca96690cdf794b55402b3c5b7b8e69e1e0fe",
+      "sourceSC": "sc/effects.sc"
+    },
+    "sc/effects_brawler.sc:Env_smoke_01": {
+      "atlases": [],
+      "clipId": 8594,
+      "export": "Env_smoke_01",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:Env_smoke_02": {
+      "atlases": [],
+      "clipId": 8593,
+      "export": "Env_smoke_02",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:Env_smoke_03": {
+      "atlases": [],
+      "clipId": 8592,
+      "export": "Env_smoke_03",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:Env_smoke_04": {
+      "atlases": [],
+      "clipId": 8591,
+      "export": "Env_smoke_04",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:cloudExplode_blue_01": {
+      "atlases": [],
+      "clipId": 57603,
+      "export": "cloudExplode_blue_01",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:cloudExplode_blue_02": {
+      "atlases": [],
+      "clipId": 57602,
+      "export": "cloudExplode_blue_02",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:cloudExplode_blue_03": {
+      "atlases": [],
+      "clipId": 57601,
+      "export": "cloudExplode_blue_03",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:cloudExplode_blue_04": {
+      "atlases": [],
+      "clipId": 57600,
+      "export": "cloudExplode_blue_04",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:cloudExplode_blue_05": {
+      "atlases": [],
+      "clipId": 57599,
+      "export": "cloudExplode_blue_05",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:cloudExplode_ground_red_01": {
+      "atlases": [],
+      "clipId": 57575,
+      "export": "cloudExplode_ground_red_01",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:cloudExplode_ground_red_02": {
+      "atlases": [],
+      "clipId": 57574,
+      "export": "cloudExplode_ground_red_02",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:cloudExplode_red_01": {
+      "atlases": [],
+      "clipId": 57559,
+      "export": "cloudExplode_red_01",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:cloudExplode_red_02": {
+      "atlases": [],
+      "clipId": 57558,
+      "export": "cloudExplode_red_02",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:cloudExplode_red_03": {
+      "atlases": [],
+      "clipId": 57557,
+      "export": "cloudExplode_red_03",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:cloudExplode_red_04": {
+      "atlases": [],
+      "clipId": 57556,
+      "export": "cloudExplode_red_04",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:cloudExplode_red_05": {
+      "atlases": [],
+      "clipId": 57555,
+      "export": "cloudExplode_red_05",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:cloudSpawn_blue_01": {
+      "atlases": [],
+      "clipId": 63247,
+      "export": "cloudSpawn_blue_01",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:cloudSpawn_blue_02": {
+      "atlases": [],
+      "clipId": 63246,
+      "export": "cloudSpawn_blue_02",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:cloudSpawn_blue_03": {
+      "atlases": [],
+      "clipId": 63245,
+      "export": "cloudSpawn_blue_03",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:cloudSpawn_ground_blue_01": {
+      "atlases": [],
+      "clipId": 63244,
+      "export": "cloudSpawn_ground_blue_01",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:cloudSpawn_ground_blue_02": {
+      "atlases": [],
+      "clipId": 63243,
+      "export": "cloudSpawn_ground_blue_02",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:cloudSpawn_ground_red_01": {
+      "atlases": [],
+      "clipId": 63242,
+      "export": "cloudSpawn_ground_red_01",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:cloudSpawn_ground_red_02": {
+      "atlases": [],
+      "clipId": 63240,
+      "export": "cloudSpawn_ground_red_02",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:cloudSpawn_red_01": {
+      "atlases": [],
+      "clipId": 63238,
+      "export": "cloudSpawn_red_01",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:cloudSpawn_red_02": {
+      "atlases": [],
+      "clipId": 63237,
+      "export": "cloudSpawn_red_02",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:cloudSpawn_red_03": {
+      "atlases": [],
+      "clipId": 63236,
+      "export": "cloudSpawn_red_03",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:dynamike_attack_blue": {
+      "atlases": [],
+      "clipId": 63388,
+      "export": "dynamike_attack_blue",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:dynamike_attack_explode_red": {
+      "atlases": [],
+      "clipId": 60724,
+      "export": "dynamike_attack_explode_red",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:fire_spark_blue_1": {
+      "atlases": [],
+      "clipId": 61775,
+      "export": "fire_spark_blue_1",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:fire_spark_blue_2": {
+      "atlases": [],
+      "clipId": 61774,
+      "export": "fire_spark_blue_2",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:fire_spark_blue_3": {
+      "atlases": [],
+      "clipId": 61773,
+      "export": "fire_spark_blue_3",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:fire_spark_red_1": {
+      "atlases": [],
+      "clipId": 61770,
+      "export": "fire_spark_red_1",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:fire_spark_red_2": {
+      "atlases": [],
+      "clipId": 61769,
+      "export": "fire_spark_red_2",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:fire_spark_red_3": {
+      "atlases": [],
+      "clipId": 61768,
+      "export": "fire_spark_red_3",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:fire_spark_trail_01": {
+      "atlases": [],
+      "clipId": 63382,
+      "export": "fire_spark_trail_01",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:fire_spark_trail_02": {
+      "atlases": [],
+      "clipId": 63381,
+      "export": "fire_spark_trail_02",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:fire_spark_trail_03": {
+      "atlases": [],
+      "clipId": 63380,
+      "export": "fire_spark_trail_03",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:groundFrag_1": {
+      "atlases": [],
+      "clipId": 1683,
+      "export": "groundFrag_1",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:groundFrag_2": {
+      "atlases": [],
+      "clipId": 1680,
+      "export": "groundFrag_2",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:groundFrag_3": {
+      "atlases": [],
+      "clipId": 1677,
+      "export": "groundFrag_3",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:groundFrag_4": {
+      "atlases": [],
+      "clipId": 63877,
+      "export": "groundFrag_4",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:groundFrag_5": {
+      "atlases": [],
+      "clipId": 63876,
+      "export": "groundFrag_5",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:groundFrag_6": {
+      "atlases": [],
+      "clipId": 63875,
+      "export": "groundFrag_6",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:gunSmoke_L": {
+      "atlases": [],
+      "clipId": 57526,
+      "export": "gunSmoke_L",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:jessie_def_destroy_shorter": {
+      "atlases": [],
+      "clipId": 63234,
+      "export": "jessie_def_destroy_shorter",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:jessie_def_spawn_blue": {
+      "atlases": [],
+      "clipId": 38805,
+      "export": "jessie_def_spawn_blue",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:jessie_def_spawn_red": {
+      "atlases": [],
+      "clipId": 38802,
+      "export": "jessie_def_spawn_red",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:particle_twinkle_01": {
+      "atlases": [],
+      "clipId": 63859,
+      "export": "particle_twinkle_01",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:particle_twinkle_02": {
+      "atlases": [],
+      "clipId": 63858,
+      "export": "particle_twinkle_02",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "sc/effects_brawler.sc:particle_twinkle_03": {
+      "atlases": [],
+      "clipId": 63857,
+      "export": "particle_twinkle_03",
+      "graph": "web/public/assets/effects/graphs/ae1d27295aea8871.json",
+      "graphSha256": "aeab44c3a1f8939e64f1e11510390c0c2f58acc9d37608db6467c8cdbf7db7c6",
+      "sourceSC": "sc/effects_brawler.sc"
+    }
+  },
+  "roots": {
+    "sc/effects.sc": {
+      "shadow_normal_circle": {
+        "clipId": 1501,
+        "graph": "/assets/native/penny_cannon_fx/graphs/effects.json",
+        "status": "prepared_in_package"
+      }
+    },
+    "sc/effects_brawler.sc": {
+      "fireball_explosion_ulti_blue": {
+        "clipId": 61747,
+        "graph": "/assets/native/penny_cannon_fx/graphs/effects_brawler.json",
+        "status": "prepared_in_package"
+      },
+      "fireball_explosion_ulti_red": {
+        "clipId": 61739,
+        "graph": "/assets/native/penny_cannon_fx/graphs/effects_brawler.json",
+        "status": "prepared_in_package"
+      },
+      "fireball_ground": {
+        "clipId": 61721,
+        "graph": "/assets/native/penny_cannon_fx/graphs/effects_brawler.json",
+        "status": "prepared_in_package"
+      },
+      "fireball_ground_red": {
+        "clipId": 61720,
+        "graph": "/assets/native/penny_cannon_fx/graphs/effects_brawler.json",
+        "status": "prepared_in_package"
+      },
+      "penny_wood_frag_1": {
+        "clipId": 61315,
+        "graph": "/assets/native/penny_cannon_fx/graphs/effects_brawler.json",
+        "status": "prepared_in_package"
+      },
+      "penny_wood_frag_2": {
+        "clipId": 61314,
+        "graph": "/assets/native/penny_cannon_fx/graphs/effects_brawler.json",
+        "status": "prepared_in_package"
+      },
+      "penny_wood_frag_3": {
+        "clipId": 61313,
+        "graph": "/assets/native/penny_cannon_fx/graphs/effects_brawler.json",
+        "status": "prepared_in_package"
+      }
+    }
+  },
+  "schemaVersion": 1,
+  "sourcePins": {
+    "apk": {
+      "path": "binaries/base.apk",
+      "sha256": "6979200a35cb1aafd34037553b5ea80cbb3648de8641c9f45f5bd2778be2ca88"
+    },
+    "dependencyManifest": {
+      "path": "research/native/combat-summons/penny-cannon-dependencies/dependencies.json",
+      "sha256": "66bef598fe68781522e07e811ad24c7a789329ea02437892432d8c04c69d8037"
+    },
+    "existingEffectsManifest": {
+      "path": "web/public/assets/effects/manifest.json",
+      "sha256": "8f4fd258617774f0256c323a879b60473657eac54f2e1bfddc5f5aaa73a6ae1a"
+    },
+    "packageManifest": {
+      "path": "research/native/combat-summons/penny-normal-effect-assets/manifest.json",
+      "sha256": "4813d42a241c94ce8023e0530004c09f4c4827436c6365d0ad518c479acaa02a"
+    },
+    "review": {
+      "path": "research/native/combat-summons/penny-normal-effect-review.json",
+      "sha256": "219d7cf9d60c37a9783e4aa883e528c7595ee477d03c464373adc0e17a79031a"
+    },
+    "sourceSC": {
+      "sc/effects.sc": "abb9323dba4a63c3431a9be5e3d954f12ea244c488a7664bbfb960a1fd11cfe1",
+      "sc/effects_brawler.sc": "98b2b4420df77ae7ce234795f979f364c9def72772fc7793c0e418b579e4c133"
+    }
+  },
+  "status": "standalone-static-assets-not-registered"
+}
